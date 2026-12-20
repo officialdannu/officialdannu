@@ -1,5 +1,9 @@
 # Hi, saya Dannu 👋
 
+<p align="center">
+  <img src="./assets/profile-animation.gif" alt="Animasi terminal bertema backend dengan aksen cyan" width="100%">
+</p>
+
 Saya seorang pengembang yang tertarik pada **backend development**, **web applications**, dan **defensive security**. Saya membangun solusi yang praktis, aman, dan mudah dipelihara.
 
 ## Tentang Saya
