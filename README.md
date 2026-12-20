@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/profile-animation.gif"
+    src="./assets/dannu135-running-text-white-smooth.gif"
     width="100%"
     alt="Dannu135 Smooth Running Text"
   />
