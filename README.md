@@ -1,50 +1,72 @@
-# Hi, saya Dannu135 👋
 
 <p align="center">
-  <img src="./assets/profile-animation.gif" alt="Animasi terminal bertema backend dengan aksen cyan" width="100%">
+  <img src="./assets/profile-banner.png" width="100%" alt="Dannu135 CyberSecurity Banner">
 </p>
 
-Saya seorang pengembang yang tertarik pada **backend development**, **web applications**, dan **defensive security**. Saya membangun solusi yang praktis, aman, dan mudah dipelihara.
+<h1 align="center">👋 Welcome To Profile Dannu135</h1>
 
-## Tentang Saya
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=DANNU135+CYBERSECURITY;Backend+Developer;Security+Enthusiast;Building+Secure+Applications" />
+</p>
 
-- 🔐 Fokus pada aplikasi audit keamanan yang bersifat pasif dan defensif
-- 🌐 Membangun backend API dengan Python dan FastAPI
-- 🐳 Menyiapkan aplikasi dengan Docker untuk deployment yang konsisten
-- 🧪 Belajar meningkatkan keamanan, reliabilitas, dan kualitas software
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=500&color=A855F7&center=true&vCenter=true&width=750&lines=DEFENSIVE+SECURITY;PYTHON+%7C+FASTAPI+%7C+DOCKER;LEARN+%7C+BUILD+%7C+SECURE" />
+</p>
 
-## Tech Stack
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+## 🧑‍💻 About Me
 
-## Featured Project
+Saya seorang pengembang yang tertarik pada **Backend Development**, **Web Applications**, dan **Defensive Security**.
 
-### [Dannu135 Security Audit](https://github.com/officialdannu/Dannu135-Security-Audit)
+- 🔐 Passive Security Auditing
+- 🌐 Backend API Development
+- 🐍 Python & FastAPI
+- 🐳 Docker Deployment
+- 🧪 Software Security & Reliability
 
-Aplikasi audit defensif berbasis FastAPI dengan pemeriksaan DNS, sertifikat TLS, HTTP security headers, atribut cookie, riwayat SQLite, dan ekspor laporan PDF.
+## ⚡ Tech Stack
 
-Project ini dirancang untuk penggunaan pada target yang memiliki izin tertulis, dengan allowlist target dan pengamanan API yang ketat.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,docker,sqlite,git,github&theme=dark" />
+</p>
 
-**Highlights:**
+## 🚀 Featured Project
 
-- Pemeriksaan keamanan pasif
-- Validasi target menggunakan allowlist
-- Proteksi endpoint dengan API key
-- Dashboard responsif
-- Deployment berbasis Docker
+### Dannu135 Security Audit
 
-## GitHub Stats
+[View Project](https://github.com/officialdannu/Dannu135-Security-Audit)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=officialdannu&show_icons=true&theme=transparent&hide_border=true)
+Aplikasi audit defensif berbasis FastAPI dengan fitur:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=officialdannu&layout=compact&theme=transparent&hide_border=true)
+- DNS Security Check
+- TLS Certificate Check
+- HTTP Security Headers
+- Cookie Security Analysis
+- SQLite History
+- PDF Report Export
+- API Key Protection
+- Target Allowlist
 
-## Connect
+## 📊 GitHub Statistics
 
-Terbuka untuk diskusi, kolaborasi project, dan pembelajaran bersama.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=officialdannu&show_icons=true&theme=tokyonight&hide_border=true" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=officialdannu&layout=compact&theme=tokyonight&hide_border=true" width="49%">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=officialdannu&theme=tokyonight&hide_border=true" width="70%">
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=650&lines=Thanks+For+Visiting+My+Profile!;Keep+Learning+Keep+Building;Stay+Secure+%F0%9F%94%90" />
+</p>
+
+<p align="center">
+  <b>DANNU135 | BUILD • LEARN • SECURE</b>
+</p>
