@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Dannu135 CyberSecurity Banner">
+  <img src="./assets/profile-animation.gif" alt="Animasi terminal bertema backend dengan aksen cyan" width="100%">
 </p>
 
 <h1 align="center">👋 Welcome To Profile Dannu135</h1>
