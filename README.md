@@ -1,6 +1,10 @@
 
 <p align="center">
-  <img src="./assets/profile-animation.gif" alt="Animasi terminal bertema backend dengan aksen cyan" width="100%">
+  <img
+    src="./assets/dannu135-running-text-white-smooth.gif"
+    width="100%"
+    alt="Dannu135 Smooth Running Text"
+  />
 </p>
 
 <h1 align="center">👋 Welcome To Profile Dannu135</h1>
